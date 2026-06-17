@@ -10,10 +10,13 @@
     "react",
     "testing"
   ],
-  "homepage": "https://github.com/ehsankhfr/jest-asset-transform.git#readme",
+  "homepage": "https://github.com/ehsankhfr/jest-asset-transform#readme",
   "repository": {
     "type": "git",
-    "url": "git+ssh://git@github.com:ehsankhfr/jest-asset-transform.git"
+    "url": "git+https://github.com/ehsankhfr/jest-asset-transform.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ehsankhfr/jest-asset-transform/issues"
   },
   "license": "MIT",
   "author": "Ehsan Khakifirooz <ehsan.khf@gmail.com>",
